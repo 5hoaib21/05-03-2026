@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+
+
+/* 
+html{
+  background-color: rgb(188, 159, 159);
+} */
+
+
+.btn-primary{
+background-color: #4ade80;
+color: white;
+border: none;
+}
